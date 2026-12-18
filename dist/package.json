@@ -1,0 +1,9 @@
+﻿{
+  "name": "devops-lab5",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node test.js",
+    "build": "node -e \"const fs=require('fs');fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist');['app.js','math.js','package.json'].forEach(f=>fs.copyFileSync(f,'dist/'+f));\""
+  }
+}
